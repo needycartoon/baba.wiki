@@ -2,7 +2,7 @@ The Braun Series 9 isn't just a shaver; it's a sophisticated grooming system. Un
 
 * **The Green Light:** This is your friend. It signifies optimal shaving performance. The blades are sharp, the battery is sufficiently charged, and the shaving head is clean. Enjoy a smooth, efficient shave.
 
-Also read: [Decoding the Glow: Understanding Your Braun Series 9 Indicator Lights](https://needytoday.com/unbiased-review-on-the-braun-series-9-indicator-lights-expert-tips-and-top-picks/)
+Also read: [braun series 9 indicator lights](https://needytoday.com/unbiased-review-on-the-braun-series-9-indicator-lights-expert-tips-and-top-picks/)
 
 * **The Yellow Light:** This is a gentle reminder. It could indicate a few things:
     * **Low Battery:** Time to recharge! A low battery can affect shaving performance and may lead to irritation.
